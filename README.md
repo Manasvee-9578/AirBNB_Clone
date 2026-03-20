@@ -17,7 +17,7 @@ A full-stack Airbnb clone that replicates the core functionalities of a modern r
 
 ### Frontend
 - React.js  
-- HTML5, CSS3, JavaScript  
+- HTML5, CSS3, Typescript  
 
 ### Backend
 - Node.js  
